@@ -1,0 +1,7 @@
+{
+  "name": "Undangan Pernikahan Digital Modern",
+  "description": "Sebuah aplikasi web undangan pernikahan digital yang modern, elegan, dan kaya fitur. Menampilkan profil pasangan, detail acara, galeri, RSVP, buku tamu berbasis AI, dan musik latar romantis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
